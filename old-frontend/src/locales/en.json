@@ -270,12 +270,12 @@
             "modal": {
                 "title": "API key",
                 "alert": {
-                    "expired": "Your old API key expired. You will need to generate a new one to continue using the IsardVDI API with external applications. You can generate a new one below.",
+                    "expired": "Your old API key expired. You will need to generate a new one to continue using the RockyXvdi API with external applications. You can generate a new one below.",
                     "regenerated": "Your old API key was deleted. Below you can copy the new one."
                 },
                 "new-key": {
                     "title": "Generate a new API key",
-                    "description": "You can generate a new API key to use with external applications that integrate with the IsardVDI API.",
+                    "description": "You can generate a new API key to use with external applications that integrate with the RockyXvdi API.",
                     "warning": "You will only be able to see the API key once, so make sure to store it in a safe place.",
                     "buttons": {
                         "generate": "Generate",
@@ -299,7 +299,7 @@
         "ssh-key": {
             "modal": {
                 "title": "Bastion SSH key",
-                "description": "Add to your profile the SSH public key of the device you will connect to IsardVDI from. This key will let that device authenticate to access, over SSH and through the bastion, your desktops and the desktops of the deployments you own or co-own.\nYou only need to add the key to your profile once; there is no need to set it up manually on each desktop. If you remove the key from your profile, access through that key will be revoked.",
+                "description": "Add to your profile the SSH public key of the device you will connect to RockyXvdi from. This key will let that device authenticate to access, over SSH and through the bastion, your desktops and the desktops of the deployments you own or co-own.\nYou only need to add the key to your profile once; there is no need to set it up manually on each desktop. If you remove the key from your profile, access through that key will be revoked.",
                 "label": "Your device's SSH public key:",
                 "invalid": "This doesn't look like a valid SSH public key.",
                 "buttons": {
@@ -830,7 +830,7 @@
             },
             "other-logins": "Or login with",
             "powered-by": "Powered by {isardvdi}",
-            "isard-logo-alt": "The IsardVDI logo is a chamois head."
+            "isard-logo-alt": "The RockyXvdi logo is a chamois head."
         },
         "select-category": {
             "title": "Select a category to login",
@@ -839,7 +839,7 @@
             "logout": "Logout"
         },
         "maintenance": {
-            "title": "Currently, Isard service is under maintenance",
+            "title": "Currently, RockyXvdi service is under maintenance",
             "the-service": "The service is going to be available again in a few minutes",
             "sorry": "Sorry for the inconvenience",
             "go-login": "Go to login"
@@ -881,7 +881,7 @@
                 "title": "There are no templates to display with current filters"
             },
             "which-template": "Which desktop do you want to use?",
-            "persistent": "Persistent desktops",
+            "persistent": "Persistent RockyXvdi desktops",
             "persistent-compact": "Persistent",
             "volatile": "Temporal desktops",
             "volatile-compact": "Temporal",
@@ -1520,7 +1520,7 @@
             "title": "Forgot password",
             "label": "Email",
             "placeholder": "Email",
-            "description": "Requires a verified IsardVDI email address",
+            "description": "Requires a verified RockyXvdi email address",
             "reset-password": "Reset password",
             "email-sent": "An email has been sent to the given email for password recovery. Please check your inbox and follow the instructions. Redirecting to login in {seconds} seconds"
         },
@@ -1531,7 +1531,7 @@
             "title": "Email verification",
             "label": "Email",
             "placeholder": "Email",
-            "description": "The email address must be verified by IsardVDI",
+            "description": "The email address must be verified by RockyXvdi",
             "send-verify-email": "Send email",
             "email-sent": "An email has been sent to the given email for verification. Please check your inbox and follow the instructions. Redirecting to login in {seconds} seconds",
             "email-verified": "The email address has been correctly verified. Redirecting to login in {seconds} seconds",

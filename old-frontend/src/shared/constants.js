@@ -4,7 +4,7 @@ export const apiV3Segment = '/api/v4'
 export const apiWebSockets = '/socket.io'
 export const apiAdminSegment = '/isard-admin'
 export const authenticationSegment = '/authentication'
-export const appTitle = 'IsardVDI'
+export const appTitle = 'RockyXvdi'
 export const sessionCookieName = 'isardvdi_session'
 
 export const cardIcons = {

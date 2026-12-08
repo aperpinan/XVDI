@@ -5,8 +5,8 @@
   },
   "views": {
     "maintenance": {
-      "the-service": "Isard wird in wenigen Minuten wieder verfügbar sein",
-      "title": "Derzeit wird Isard gewartet",
+      "the-service": "RockyXvdi wird in wenigen Minuten wieder verfügbar sein",
+      "title": "Derzeit wird RockyXvdi gewartet",
       "sorry": "Entschuldigung für die Unannehmlichkeiten",
       "go-login": "Zur Anmeldung gehen"
     },
@@ -162,7 +162,7 @@
         "select-category": "Bitte wählen Sie eine Option"
       },
       "title": "Anmelden",
-      "isard-logo-alt": "Das IsardVDI-Logo ist ein Gämsenkopf.",
+      "isard-logo-alt": "Das RockyXvdi-Logo ist ein Gämsenkopf.",
       "powered-by": "Angetrieben von {isardvdi}",
       "errors": {
         "500": "Serverfehler",

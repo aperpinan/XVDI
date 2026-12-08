@@ -8,7 +8,7 @@
       tag="p"
     >
       <template #isardvdi>
-        <strong>IsardVDI</strong>
+        <strong>RockyXvdi</strong>
       </template>
     </i18n>
   </a>

@@ -5,5 +5,5 @@ services:
 
   isard-victoriametrics:
     ports:
-      # 9090 (legacy Prometheus port) -> VictoriaMetrics' 8428, bound to the infra IP
-      - "${INFRASTRUCTURE_HOST_IP:-0.0.0.0}:9090:8428"
+      # 9091 (9090 is taken by Cockpit on this host) -> VictoriaMetrics' 8428, bound to the infra IP
+      - "${INFRASTRUCTURE_HOST_IP:-0.0.0.0}:9091:8428"

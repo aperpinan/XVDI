@@ -270,12 +270,12 @@
       "modal": {
         "title": "Llave API",
         "alert": {
-          "expired": "Tu antigua llave API ha caducado. Necesitarás generar una nueva para seguir utilizando la API de IsardVDI con aplicaciones externas. Puedes generar una nueva a continuación.",
+          "expired": "Tu antigua llave API ha caducado. Necesitarás generar una nueva para seguir utilizando la API de RockyXvdi con aplicaciones externas. Puedes generar una nueva a continuación.",
           "regenerated": "La llave API se ha eliminado. Debajo puedes copiar la nueva."
         },
         "new-key": {
           "title": "Generar una nueva llave API",
-          "description": "Puedes generar una nueva llave API para usar con aplicaciones externas que integren la API de IsardVDI.",
+          "description": "Puedes generar una nueva llave API para usar con aplicaciones externas que integren la API de RockyXvdi.",
           "warning": "Solo podrás ver la llave API una vez, así que asegúrate de guardarla en un lugar seguro.",
           "buttons": {
             "generate": "Generar",
@@ -299,7 +299,7 @@
     "ssh-key": {
       "modal": {
         "title": "Clave SSH de bastión",
-        "description": "Añade a tu perfil la clave pública SSH del dispositivo desde el que te conectarás a IsardVDI. Esta clave permitirá que ese dispositivo se autentique para acceder mediante SSH, a través del bastión, a tus escritorios y a los escritorios de los despliegues de los que seas propietario o copropietario.\nSolo hace falta añadir la clave a tu perfil una vez; no es necesario configurarla manualmente en cada escritorio. Si eliminas la clave de tu perfil, el acceso mediante esta clave quedará revocado.",
+        "description": "Añade a tu perfil la clave pública SSH del dispositivo desde el que te conectarás a RockyXvdi. Esta clave permitirá que ese dispositivo se autentique para acceder mediante SSH, a través del bastión, a tus escritorios y a los escritorios de los despliegues de los que seas propietario o copropietario.\nSolo hace falta añadir la clave a tu perfil una vez; no es necesario configurarla manualmente en cada escritorio. Si eliminas la clave de tu perfil, el acceso mediante esta clave quedará revocado.",
         "label": "Clave pública SSH de tu dispositivo:",
         "invalid": "La clave pública SSH proporcionada no es válida.",
         "buttons": {
@@ -831,7 +831,7 @@
       },
       "other-logins": "O iniciar sesión con",
       "powered-by": "Funciona con {isardvdi}",
-      "isard-logo-alt": "El logotipo de IsardVDI es la cabeza de un rebeco."
+      "isard-logo-alt": "El logotipo de RockyXvdi es la cabeza de un rebeco."
     },
     "select-category": {
       "title": "Selecciona una categoría para iniciar sesión",
@@ -840,7 +840,7 @@
       "logout": "Cerrar sesión"
     },
     "maintenance": {
-      "title": "Actualmente, el servicio de Isard se encuentra en mantenimiento",
+      "title": "Actualmente, el servicio de RockyXvdi se encuentra en mantenimiento",
       "the-service": "El servicio volverá a estar disponible en un rato",
       "sorry": "Disculpen las molestias",
       "go-login": "Ir a inicio de sesión"
@@ -1535,7 +1535,7 @@
       "title": "Reestablecer contraseña",
       "label": "Correo electrónico",
       "placeholder": "Correo electrónico",
-      "description": "Requiere una dirección de correo electrónico verificada por IsardVDI",
+      "description": "Requiere una dirección de correo electrónico verificada por RockyXvdi",
       "reset-password": "Reestablecer contraseña",
       "email-sent": "Se ha enviado un correo electrónico a la dirección indicada para recuperar la contraseña. Por favor, compruebe su bandeja de entrada y siga las instrucciones. Redirigiendo al inicio de sesión en {seconds} segundos."
     },
@@ -1546,7 +1546,7 @@
       "title": "Verificación de correo electrónico",
       "label": "Correo electrónico",
       "placeholder": "Correo electrónico",
-      "description": "La dirección de correo electrónico será verificada por IsardVDI",
+      "description": "La dirección de correo electrónico será verificada por RockyXvdi",
       "send-verify-email": "Enviar correo de verificación",
       "email-sent": "Se ha enviado un correo electrónico a la dirección proporcionada para su verificación. Por favor, revisa tu bandeja de entrada y sigue las instrucciones. Redirigiendo al inicio de sesión en {seconds} segundos.",
       "email-verified": "El correo electrónico se ha verificado correctamente. Redirigiendo al inicio de sesión en {seconds} segundos.",

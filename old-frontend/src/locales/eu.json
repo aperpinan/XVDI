@@ -520,7 +520,7 @@
         "forgot-password": "Pasahitza ahaztu duzu?"
       },
       "other-logins": "edo honako hauek erabiliz hasi",
-      "isard-logo-alt": "IsardVDIren logotipoa sarrio baten burua da.",
+      "isard-logo-alt": "RockyXvdiren logotipoa sarrio baten burua da.",
       "powered-by": "Egilea {isardvdi}",
       "errors": {
         "401": "Erabiltzailea edo pasahitza ez dira zuzenak",
@@ -536,7 +536,7 @@
       "logout": "Saioa itxi"
     },
     "maintenance": {
-      "title": "Momentu honetan, Isard zerbitzua mantentze-lanetan dago",
+      "title": "Momentu honetan, RockyXvdi zerbitzua mantentze-lanetan dago",
       "the-service": "Zerbitzua berehala egongo da erabilgarri",
       "sorry": "barkatu eragozpenak",
       "go-login": "Joan saioa hastera"
@@ -1226,7 +1226,7 @@
     "forgot-password": {
       "placeholder": "Posta Elektronikoa",
       "label": "Posta Elektronikoa",
-      "description": "IsardVDI helbide elektroniko egiaztatua behar du",
+      "description": "RockyXvdi helbide elektroniko egiaztatua behar du",
       "reset-password": "Berrezarri pasahitza",
       "email-sent": "Adierazitako helbidera mezu elektroniko bat bidali da pasahitza berreskuratzeko. Mesedez, egiaztatu sarrerako ontzia eta segi jarraibideei. Saio-hasierara birbideratzen {seconds} segundotan",
       "title": "Pasahitza ahaztu da"
@@ -1236,7 +1236,7 @@
       "title": "Posta elektronikoaren bidezko egiaztapena",
       "label": "Posta elektronikoa",
       "placeholder": "Posta elektronikoa",
-      "description": "Helbide elektronikoa IsardVDIk egiaztatu behar du",
+      "description": "Helbide elektronikoa RockyXvdik egiaztatu behar du",
       "send-verify-email": "Bidali posta elektronikoa",
       "email-sent": "Mezu elektroniko bat bidali da egiaztatzeko. Berrikusi zure sarrerako ontzia eta segi jarraibideei. Birbideratzea, saioa {seconds} segundotan hasteko",
       "email-verified": "Helbide elektronikoa behar bezala egiaztatu da. Saioaren hasierara birbideratzen, {seconds} ““segundo”tan"
@@ -1513,12 +1513,12 @@
       "modal": {
         "title": "API gakoa",
         "alert": {
-          "expired": "Zure API gako zaharra iraungita dago. Berri bat sortu beharko duzu IsardVDI API kanpoko aplikazioekin erabiltzen jarraitzeko. Behean sortu dezakezu berri bat.",
+          "expired": "Zure API gako zaharra iraungita dago. Berri bat sortu beharko duzu RockyXvdi API kanpoko aplikazioekin erabiltzen jarraitzeko. Behean sortu dezakezu berri bat.",
           "regenerated": "Zure API gako zaharra ezabatu da. Behean kopiatu dezakezu berria."
         },
         "new-key": {
           "title": "Sortu API gako berri bat",
-          "description": "API gako berri bat sortu dezakezu IsardVDI APIarekin integratzen diren kanpoko aplikazioekin erabiltzeko.",
+          "description": "API gako berri bat sortu dezakezu RockyXvdi APIarekin integratzen diren kanpoko aplikazioekin erabiltzeko.",
           "warning": "API gakoa behin bakarrik ikusi ahal izango duzu, beraz, ziurtatu toki seguru batean gordetzen duzula.",
           "buttons": {
             "generate": "Sortu",

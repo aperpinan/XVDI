@@ -908,7 +908,7 @@
                 "login": "Login"
             },
             "other-logins": "Lub zaloguj się za pomocą",
-            "isard-logo-alt": "Logo IsardVDI to głowa kozicy.",
+            "isard-logo-alt": "Logo RockyXvdi to głowa kozicy.",
             "powered-by": "Stworzone i rozwijane przez {isardvdi}",
             "title": "Login"
         },
@@ -1014,7 +1014,7 @@
         "maintenance": {
             "the-service": "Usługa będzie ponownie dostępna za kilka minut",
             "sorry": "Przepraszamy za niedogodności",
-            "title": "Obecnie usługa Isard jest w trakcie konserwacji",
+            "title": "Obecnie usługa RockyXvdi jest w trakcie konserwacji",
             "go-login": "Przejdź do logowania"
         },
         "cancel": "Anuluj"

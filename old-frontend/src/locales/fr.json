@@ -38,7 +38,7 @@
       "maintenance": {
         "sorry": "Désolé pour le désagrément",
         "the-service": "Le service sera à nouveau disponible dans quelques minutes",
-        "title": "Actuellement, le service Isard est en maintenance"
+        "title": "Actuellement, le service RockyXvdi est en maintenance"
       },
       "login": {
         "other-logins": "Ou connectez-vous avec",
@@ -50,7 +50,7 @@
         },
         "title": "Se connecter",
         "admin": "Administration",
-        "isard-logo-alt": "Le logo d’IsardVDI est une tête de chamois.",
+        "isard-logo-alt": "Le logo d’RockyXvdi est une tête de chamois.",
         "powered-by": "Propulsé par"
       },
       "error": {
@@ -170,7 +170,7 @@
     "maintenance": {
       "sorry": "Désolé pour le désagrément",
       "the-service": "Le service sera de nouveau disponible dans quelques minutes",
-      "title": "Actuellement, le service Isard est en maintenance",
+      "title": "Actuellement, le service RockyXvdi est en maintenance",
       "go-login": "Aller à la connexion"
     },
     "error": {
@@ -183,7 +183,7 @@
       "go-home": "Retour à l’accueil"
     },
     "login": {
-      "isard-logo-alt": "Le logo d’IsardVDI est une tête de chamois.",
+      "isard-logo-alt": "Le logo d’RockyXvdi est une tête de chamois.",
       "powered-by": "Propulsé par {isardvdi}",
       "other-logins": "Ou se connecter avec",
       "form": {
