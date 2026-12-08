@@ -73,7 +73,7 @@ const props = withDefaults(defineProps<Props>(), {
         <div>
           <p>
             {{ t('layouts.login.works-with') }}
-            <a class="font-bold hover:underline" :href="isardVdiUrl">IsardVDI</a>
+            <a class="font-bold hover:underline" :href="isardVdiUrl">RockyXvdi</a>
           </p>
         </div>
       </div>

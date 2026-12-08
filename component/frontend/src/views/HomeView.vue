@@ -2,6 +2,6 @@
 
 <template>
   <main>
-    <h1>Welcome to IsardVDI</h1>
+    <h1>Welcome to RockyXvdi</h1>
   </main>
 </template>
