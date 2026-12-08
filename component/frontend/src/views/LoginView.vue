@@ -581,7 +581,9 @@ const submitLogin = async (options: ClientOptions<LoginData>): Promise<boolean> 
     return true
   }
 
-  window.location.pathname = getPreferredFrontend() === 'vue3' ? '/frontend/desktops' : '/'
+  // RockyXvdi: land on the new interface unless the user picked the legacy one.
+  // In `deprecated` mode the router guard still bounces /frontend to the old frontend.
+  window.location.pathname = getPreferredFrontend() === 'vue2' ? '/' : '/frontend/desktops'
   return true
 }
 

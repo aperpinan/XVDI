@@ -30,6 +30,7 @@ import { SIDEBAR_COOKIE_NAME } from '@/components/ui/sidebar/utils'
 import { sidebarItemsContainer } from '.'
 import SidebarItem from '@/components/sidebar/SidebarItem.vue'
 import SidebarToggle from '@/components/sidebar/SidebarToggle.vue'
+import ThemeToggle from '@/components/sidebar/ThemeToggle.vue'
 import type { SidebarItem as SidebarItemType } from '@/lib/navigation'
 import type { UserResponse } from '@/gen/oas/apiv4/types.gen'
 import { BrandLogo } from '@/components/logo'
@@ -258,6 +259,7 @@ const expandedLogoClass = computed(() => {
               >
               </TooltipContent>
             </Tooltip>
+            <ThemeToggle :collapsed="!open" />
             <Tooltip>
               <TooltipTrigger as-child>
                 <SidebarItem

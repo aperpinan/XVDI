@@ -82,39 +82,35 @@
   --sidebar-ring: oklch(0.708 0 0);
 }
 
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.145 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.145 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.396 0.141 25.723);
-  --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.269 0 0);
-  --input: oklch(0.269 0 0);
-  --ring: oklch(0.439 0 0);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.269 0 0);
-  --sidebar-ring: oklch(0.439 0 0);
+/* Dark mode for the shadcn tokens, tied to the RockyXvdi palette (see the end of this file). */
+:root.dark {
+  --background: var(--base-background);
+  --foreground: var(--gray-warm-900);
+  --card: var(--base-white);
+  --card-foreground: var(--gray-warm-900);
+  --popover: var(--base-white);
+  --popover-foreground: var(--gray-warm-900);
+  --primary: var(--brand-700);
+  --primary-foreground: var(--base-white);
+  --secondary: var(--gray-warm-100);
+  --secondary-foreground: var(--gray-warm-900);
+  --muted: var(--gray-warm-100);
+  --muted-foreground: var(--gray-warm-500);
+  --accent: var(--gray-warm-100);
+  --accent-foreground: var(--gray-warm-900);
+  --destructive: var(--error-600);
+  --destructive-foreground: var(--error-800);
+  --border: var(--base-border);
+  --input: var(--base-border);
+  --ring: var(--brand-600);
+  --sidebar: var(--base-menu);
+  --sidebar-foreground: var(--gray-warm-600);
+  --sidebar-primary: var(--brand-700);
+  --sidebar-primary-foreground: var(--base-white);
+  --sidebar-accent: var(--base-menu-hover);
+  --sidebar-accent-foreground: var(--gray-warm-800);
+  --sidebar-border: var(--gray-warm-300);
+  --sidebar-ring: var(--brand-600);
 }
 
 @layer base {
@@ -455,4 +451,174 @@
   [role='button']:not([disabled]) {
     cursor: pointer;
   }
+}
+
+/* RockyXvdi dark theme: palette remapped when <html class="dark"> */
+:root.dark {
+  color-scheme: dark;
+  --gray-warm-25: hsl(195, 12%, 9%);
+  --gray-warm-50: hsl(195, 12%, 11%);
+  --gray-warm-100: hsl(195, 12%, 14%);
+  --gray-warm-200: hsl(195, 12%, 20%);
+  --gray-warm-300: hsl(195, 12%, 27%);
+  --gray-warm-400: hsl(195, 12%, 42%);
+  --gray-warm-500: hsl(195, 10%, 58%);
+  --gray-warm-600: hsl(195, 10%, 72%);
+  --gray-warm-700: hsl(195, 10%, 80%);
+  --gray-warm-800: hsl(195, 10%, 88%);
+  --gray-warm-900: hsl(195, 10%, 93%);
+  --gray-warm-950: hsl(195, 10%, 96%);
+  --base-white: hsl(200, 18%, 13%);
+  --base-background: hsl(200, 22%, 8%);
+  --base-menu: hsl(200, 20%, 10%);
+  --base-menu-hover: hsl(200, 16%, 16%);
+  --base-menu-current: hsl(200, 16%, 18%);
+  --base-banner: hsl(41, 40%, 16%);
+  --base-border: hsl(200, 10%, 24%);
+  --brand-50: hsl(189, 41%, 12%);
+  --brand-100: hsl(189, 41%, 15%);
+  --brand-200: hsl(192, 48%, 20%);
+  --brand-300: hsl(191, 48%, 28%);
+  --brand-400: hsl(191, 48%, 40%);
+  --brand-500: hsl(190, 48%, 52%);
+  --brand-600: hsl(190, 29%, 62%);
+  --brand-700: hsl(190, 55%, 68%);
+  --brand-800: hsl(189, 55%, 78%);
+  --brand-900: hsl(191, 55%, 88%);
+  --error-25: hsl(0, 45%, 8%);
+  --error-50: hsl(358, 45%, 10%);
+  --error-100: hsl(358, 45%, 15%);
+  --error-200: hsl(359, 45%, 19%);
+  --error-300: hsl(359, 45%, 24%);
+  --error-800: hsl(359, 45%, 74%);
+  --error-900: hsl(358, 46%, 90%);
+  --error-950: hsl(0, 46%, 92%);
+  --success-25: hsl(144, 38%, 8%);
+  --success-50: hsl(141, 38%, 10%);
+  --success-100: hsl(141, 38%, 15%);
+  --success-200: hsl(141, 45%, 20%);
+  --success-300: hsl(141, 38%, 25%);
+  --success-800: hsl(142, 39%, 71%);
+  --success-900: hsl(140, 39%, 80%);
+  --success-950: hsl(141, 40%, 90%);
+  --warning-25: hsl(42, 45%, 8%);
+  --warning-50: hsl(42, 45%, 8%);
+  --warning-100: hsl(42, 45%, 10%);
+  --warning-200: hsl(44, 45%, 23%);
+  --warning-300: hsl(42, 45%, 20%);
+  --warning-400: hsl(42, 45%, 27%);
+  --warning-500: hsl(42, 45%, 30%);
+  --warning-600: hsl(42, 45%, 34%);
+  --warning-800: hsl(42, 50%, 74%);
+  --warning-900: hsl(42, 50%, 80%);
+  --warning-950: hsl(42, 50%, 87%);
+  --info-25: hsl(192, 38%, 8%);
+  --info-50: hsl(195, 38%, 10%);
+  --info-100: hsl(194, 38%, 15%);
+  --info-800: hsl(193, 39%, 71%);
+  --info-900: hsl(195, 39%, 80%);
+  --info-950: hsl(194, 39%, 85%);
+  --secondary-1-100: hsl(68, 44%, 8%);
+  --secondary-1-200: hsl(67, 45%, 12%);
+  --secondary-1-300: hsl(67, 45%, 18%);
+  --secondary-1-400: hsl(67, 45%, 27%);
+  --secondary-1-550: hsl(68, 72%, 68%);
+  --secondary-1-600: hsl(68, 100%, 82%);
+  --secondary-1-700: hsl(68, 90%, 88%);
+  --secondary-2-100: hsl(16, 45%, 8%);
+  --secondary-2-200: hsl(16, 45%, 12%);
+  --secondary-2-300: hsl(16, 45%, 18%);
+  --secondary-2-400: hsl(16, 45%, 28%);
+  --secondary-2-600: hsl(21, 100%, 77%);
+  --secondary-2-800: hsl(21, 18%, 25%);
+  --secondary-2-900: hsl(21, 100%, 85%);
+  --secondary-3-100: hsl(174, 41%, 8%);
+  --secondary-3-200: hsl(174, 45%, 12%);
+  --secondary-3-300: hsl(174, 45%, 18%);
+  --secondary-3-400: hsl(174, 45%, 27%);
+  --secondary-3-550: hsl(173, 52%, 66%);
+  --secondary-3-600: hsl(173, 63%, 81%);
+  --secondary-3-700: hsl(173, 63%, 88%);
+  --secondary-4-400: hsl(174, 45%, 27%);
+  --badges-purple-200: hsl(245, 45%, 18%);
+  --badges-purple-700: hsl(257, 72%, 70%);
+  --badges-indigo-200: hsl(222, 45%, 18%);
+  --badges-indigo-700: hsl(239, 60%, 70%);
+  --badges-violet-200: hsl(250, 45%, 18%);
+  --badges-violet-600: hsl(261, 84%, 70%);
+  --badges-violet-700: hsl(262, 71%, 70%);
+  --badges-violet-900: hsl(262, 68%, 70%);
+  --badges-viewer-blue: hsl(173, 41%, 70%);
+  --badges-viewer-violet: hsl(255, 45%, 18%);
+  --labs-100: hsl(265, 45%, 18%);
+  --labs-200: hsl(271, 45%, 18%);
+  --labs-300: hsl(250, 53%, 70%);
+  --ring-brand-color: hsl(188, 55%, 68%, 0.28);
+  --ring-gray-color: hsl(195, 10%, 60%, 0.2);
+  --ring-gray-secondary-color: hsl(195, 10%, 60%, 0.26);
+}
+
+/*
+ * Dark mode fixes for colours that bypass the palette (Tailwind's own
+ * white/gray utilities, hex values and scoped styles). Kept here instead of in
+ * each component so upstream IsardVDI merges stay conflict-free.
+ * Overlays, image captions and the switch thumb stay as they are.
+ */
+:root.dark .bg-white:not([role='switch'] *) {
+  background-color: var(--base-white);
+}
+:root.dark .bg-gray-50 {
+  background-color: var(--gray-warm-50);
+}
+:root.dark .text-gray-800,
+:root.dark .text-slate-700 {
+  color: var(--gray-warm-800);
+}
+:root.dark .text-gray-600 {
+  color: var(--gray-warm-600);
+}
+:root.dark .text-gray-500 {
+  color: var(--gray-warm-500);
+}
+:root.dark .border-gray-200,
+:root.dark .border-\[\#D7D3D0\],
+:root.dark .border-\[\#e7e5e4\] {
+  border-color: var(--base-border);
+}
+:root.dark .card {
+  background-color: var(--base-white);
+}
+:root.dark .ring-\[\#1018280d\] {
+  --tw-ring-color: hsl(0 0% 100% / 0.06);
+}
+
+/* Booking calendar (vue-cal ships light-only styles) */
+:root.dark .vuecal {
+  color: var(--gray-warm-800);
+}
+:root.dark .vuecal__title-bar,
+:root.dark .vuecal__weekdays-headings,
+:root.dark .vuecal__time-column {
+  background-color: var(--gray-warm-100);
+  color: var(--gray-warm-800);
+}
+:root.dark .vuecal__cell:before,
+:root.dark .vuecal__bg,
+:root.dark .vuecal__time-cell-line:before {
+  border-color: var(--base-border);
+}
+:root.dark .vuecal__cell--today,
+:root.dark .vuecal__cell--current {
+  background-color: hsl(190 40% 30% / 0.25);
+}
+:root.dark .vuecal__arrow,
+:root.dark .vuecal__title button {
+  color: var(--gray-warm-800);
+}
+
+/* Text and buttons drawn over desktop/template/lab pictures sit on a dark
+   gradient in both themes, so "white" must stay white inside the picture. */
+:root.dark :has(> .from-black\/90),
+:root.dark .bg-cover.bg-center.rounded-t-lg {
+  --base-white: hsl(0, 0%, 100%);
 }

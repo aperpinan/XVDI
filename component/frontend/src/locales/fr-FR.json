@@ -17,7 +17,7 @@
   },
   "views": {
     "verify-email": {
-      "title": "L'adresse e-mail doit être vérifiée par IsardVDI",
+      "title": "L'adresse e-mail doit être vérifiée par RockyXvdi",
       "description": "Entrez votre adresse e-mail pour recevoir un lien de vérification.",
       "email-label": "Adresse e-mail",
       "email-placeholder": "nom{'@'}exemple.com",
@@ -106,6 +106,13 @@
         "marker": "*",
         "text": "obligatoire"
       }
+    },
+    "sidebar": {
+      "theme": {
+        "light": "Thème : clair",
+        "dark": "Thème : sombre",
+        "auto": "Thème : système"
+      }
     }
   },
   "authentication": {
@@ -115,7 +122,7 @@
         "missing_category": "Sélectionner une catégorie est nécessaire",
         "invalid_credentials": "Nom d'utilisateur ou mot de passe incorrect",
         "user_disabled": "L'utilisateur est désactivé",
-        "user_disallowed": "L'utilisateur ne peut pas utiliser IsardVDI",
+        "user_disallowed": "L'utilisateur ne peut pas utiliser RockyXvdi",
         "provider_disabled": "La connexion par nom d'utilisateur et mot de passe est désactivée",
         "rate_limit_date": "Trop de tentatives de connexion. Réessayez dans {time}",
         "rate_limit": "Trop de tentatives de connexion. Réessayez plus tard"

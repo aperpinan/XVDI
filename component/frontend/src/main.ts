@@ -18,6 +18,7 @@ import { VueQueryPlugin, type VueQueryPluginOptions } from '@tanstack/vue-query'
 import { useAuthStore } from './stores/auth'
 import { checkTokenBeforeRequest } from './lib/interceptor'
 import { setupZodI18n } from './lib/zod-i18n'
+import { useTheme } from './lib/theme'
 
 // Configure Authentication OAS client
 authClient.setConfig({
@@ -46,6 +47,9 @@ const vueQueryPluginOptions: VueQueryPluginOptions = {
 }
 
 const app = createApp(App)
+
+// Light / dark / system theme, kept in sync with the sidebar toggle.
+useTheme()
 
 // Forward Vue-internal errors (render/watcher/lifecycle/computed) to Faro.
 // Without this Vue 3 swallows them before Faro's window.onerror hook fires.

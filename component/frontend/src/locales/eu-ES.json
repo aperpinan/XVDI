@@ -140,7 +140,7 @@
   },
   "views": {
     "verify-email": {
-      "title": "Helbide elektronikoa IsardVDI-k egiaztatu behar du",
+      "title": "Helbide elektronikoa RockyXvdi-k egiaztatu behar du",
       "description": "Sartu zure helbide elektronikoa egiaztapen esteka jasotzeko.",
       "email-label": "Helbide elektronikoa",
       "email-placeholder": "izena{'@'}adibidea.com",
@@ -1224,7 +1224,7 @@
     },
     "maintenance": {
       "title": "Mantentze-lanetan",
-      "description": "IsardVDI zerbitzua minutu gutxi barru egongo da berriro erabilgarri. Barkatu eragozpenak.",
+      "description": "RockyXvdi zerbitzua minutu gutxi barru egongo da berriro erabilgarri. Barkatu eragozpenak.",
       "button": "Joan saio-hasierara"
     }
   },
@@ -1240,7 +1240,7 @@
       "api-key-modal": {
         "title": "API gakoa",
         "alert": {
-          "expired": "Zure API gako zaharra iraungita dago. Berri bat sortu beharko duzu IsardVDI API kanpoko aplikazioekin erabiltzen jarraitzeko. Behean sortu dezakezu berri bat.",
+          "expired": "Zure API gako zaharra iraungita dago. Berri bat sortu beharko duzu RockyXvdi API kanpoko aplikazioekin erabiltzen jarraitzeko. Behean sortu dezakezu berri bat.",
           "regenerated": "Zure API gako zaharra ezabatu da. Behean kopiatu dezakezu berria.",
           "expired-title": "API gakoa iraungita",
           "error-title": "Eskaerak huts egin du",
@@ -1257,7 +1257,7 @@
         },
         "new-key": {
           "title": "Sortu API gako berri bat",
-          "description": "API gako berri bat sortu dezakezu IsardVDI APIarekin integratzen diren kanpoko aplikazioekin erabiltzeko.",
+          "description": "API gako berri bat sortu dezakezu RockyXvdi APIarekin integratzen diren kanpoko aplikazioekin erabiltzeko.",
           "warning": "API gakoa behin bakarrik ikusi ahal izango duzu, beraz, ziurtatu toki seguru batean gordetzen duzula.",
           "buttons": {
             "generate": "Sortu",
@@ -1941,6 +1941,11 @@
         "title": "Laguntza",
         "docs": "Dokumentazioa",
         "viewers": "Ikustaileak"
+      },
+      "theme": {
+        "light": "Gaia: argia",
+        "dark": "Gaia: iluna",
+        "auto": "Gaia: sistema"
       }
     },
     "session-modal": {
@@ -3294,7 +3299,7 @@
         "missing_category": "Kategoria bat hautatu behar da",
         "invalid_credentials": "Erabiltzailea edo pasahitza ez dira zuzenak",
         "user_disabled": "Erabiltzailea desgaituta dago",
-        "user_disallowed": "Erabiltzaileak ezin du IsardVDI erabili",
+        "user_disallowed": "Erabiltzaileak ezin du RockyXvdi erabili",
         "provider_disabled": "Erabiltzaile eta pasahitzarekin saioa hastea desgaituta dago",
         "rate_limit_date": "Sesioa hasteko saiakera gehiegi izan dira. Saiatu berriro {time}-an",
         "rate_limit": "Sesioa hasteko saiakera gehiegi izan dira. Saiatu berriro geroago"
